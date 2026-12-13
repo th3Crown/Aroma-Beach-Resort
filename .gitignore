@@ -4,4 +4,9 @@ storage/cache/*
 storage/sessions/*
 storage/invoices/*
 public/uploads/*
+!storage/logs/.gitkeep
+!storage/sessions/.gitkeep
+!public/uploads/.gitkeep
 vendor/
+.junie/
+.vscode/
