@@ -1,0 +1,7 @@
+.env
+storage/logs/*
+storage/cache/*
+storage/sessions/*
+storage/invoices/*
+public/uploads/*
+vendor/
